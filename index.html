@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <title>Document</title>
+</head>
+<body>
+     <div class="container mx-auto mt-10 border-b-[1px] border-gray-400 flex justify-center items-center p-5 ">
+          <div class="w-2/1 h-auto">
+               <h1 class="text-3xl font-bold">✍️ TODO Applications</h1>
+               <p>Manage your daily tasks</p>
+          </div>
+          <div class="w-2/1 h-auto flex justify-end items-center">
+               <h1 class="uppercase font-bold text-3xl w-[150px] h-[50px] flex justify-center items-center rounded-lg hover:border-[2px] hover:border-red-500">robin</h1>
+          </div>
+     </div>
+     <section class="mt-5 container mx-auto border border-blue-400/50 p-5">
+          <div  class="w-full flex justify-end items-center gap-x-5 border-b-[1px] border-gray-400/20 pb-5">
+               <input id="input" class="w-[200px] h-[40px] border border-blue-400 rounded-lg px-2" placeholder="enter data">
+               <button id="button" class="w-[100px] h-[40px] bg-blue-500 rounded-lg text-white uppercase cursor-pointer hover:bg-blue-500/60">add task</button>
+          </div>
+          <div class="mt-5 container mx-auto w-[300px] h-[300px] border-1 rounded-lg p-3">
+               <h1 class="w-full h-[50px] border-b-[1px] border-blue-400/40 flex justify-center items-center text-3xl uppercase">todo list</h1>
+               <p id="list" class="p-3"></p>
+          </div>
+     </section>
+     <script src="./fast.js"></script>
+</body>
+</html>
